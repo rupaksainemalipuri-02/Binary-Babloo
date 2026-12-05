@@ -37,7 +37,7 @@ function invokeServer(reqOpts) {
 test("server serves public/index.html, public/styles.css, public/app.js and /api/tutor", async () => {
   const html = await invokeServer({ method: "GET", url: "/" });
   assert.equal(html.status, 200);
-  assert.ok(html.text.includes("Binary Search tutor"));
+  assert.ok(html.text.includes("Binary Babloo"));
 
   const js = await invokeServer({ method: "GET", url: "/app.js" });
   assert.equal(js.status, 200);
