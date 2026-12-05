@@ -63,4 +63,4 @@ if (require.main === module) {
   );
 }
 
-module.exports = { server, shim, readBody };
+module.exports = server;

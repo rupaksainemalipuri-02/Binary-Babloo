@@ -1,7 +1,7 @@
 const assert = require("node:assert/strict");
 const { Readable } = require("node:stream");
 const test = require("node:test");
-const { server } = require("../server");
+const server = require("../server");
 
 function invokeServer(reqOpts) {
   return new Promise((resolve) => {
